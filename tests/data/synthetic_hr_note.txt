@@ -1,0 +1,11 @@
+ONBOARDING RECORD (SYNTHETIC)
+
+Employee Email: hajar@example.com
+Spanish ID (synthetic): 12345678Z
+US Payroll SSN (synthetic): 123-45-6789
+Emergency Phone: +1-202-555-0147
+Internal IP: 203.0.113.9
+HR Portal: https://hr.example.org/profiles/onboarding
+Backup IBAN: FR1420041010050500013M02606
+
+Follow-up: confirm hajar@example.com before 2026-06-01.

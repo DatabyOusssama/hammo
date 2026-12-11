@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Pluggable national-ID regex patterns for Hammo.
+# Each [[patterns]] entry defines a rule loaded at runtime by RegexDetector.
+
+[[patterns]]
+id = "us_ssn"
+label = "NATIONAL_ID"
+description = "US Social Security Number (XXX-XX-XXXX)"
+regex = '(?<![0-9-])(?!000|666|9\d\d)\d{3}-(?!00)\d{2}-(?!0000)\d{4}(?![0-9-])'
+score = 0.92
+checksum = "none"
+
+[[patterns]]
+id = "es_dni"
+label = "NATIONAL_ID"
+description = "Spanish Documento Nacional de Identidad (8 digits + mod-23 check letter)"
+regex = '\b\d{8}[A-HJ-NP-TV-Z]\b'
+score = 0.96
+checksum = "es_dni"
+
+[[patterns]]
+id = "fr_nir"
+label = "NATIONAL_ID"
+description = "French NIR / INSEE number (13 digits + 2-digit mod-97 key)"
+regex = '\b[12]\s?\d{2}\s?(?:0[1-9]|1[0-2]|[2-9]\d)\s?(?:\d{2}|2[AB])\s?\d{3}\s?\d{3}\s?\d{2}\b'
+score = 0.95
+checksum = "fr_nir"
+
+[[patterns]]
+id = "uk_nino"
+label = "NATIONAL_ID"
+description = "UK National Insurance Number"
+regex = '\b(?!BG|GB|NK|KN|TN|NT|ZZ)[A-CEGHJ-PR-TW-Z][A-CEGHJ-NPR-TW-Z]\s?\d{2}\s?\d{2}\s?\d{2}\s?[A-D]\b'
+score = 0.90
+checksum = "none"

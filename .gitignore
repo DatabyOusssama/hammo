@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing / caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Hammo generated artifacts (never commit real secret maps)
+*.hammo-map
+*.clean.txt
+*.restored.txt
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

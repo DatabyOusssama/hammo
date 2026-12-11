@@ -1,0 +1,10 @@
+SERVICE AGREEMENT — SYNTHETIC DEMO
+
+Prepared for: Acme Example Corp (contact: oussama.hammougua@example.com)
+Secondary phone: +33 6 12 34 56 78
+Settlement IBAN: DE89370400440532013000
+Portal URL: https://portal.example.org/contracts/2026-04
+Webhook secret: sk-demo-9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c
+Server IP: 192.0.2.42
+
+Please confirm receipt by replying to oussama.hammougua@example.com.

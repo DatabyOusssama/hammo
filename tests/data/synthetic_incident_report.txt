@@ -1,0 +1,11 @@
+INCIDENT POSTMORTEM (SYNTHETIC)
+
+Reporter: ops-lead@example.net
+Callback: +44 20 7946 0958
+Webhook Endpoint: https://hooks.example.com/v1/notify
+Leaked Key Sample: sk-demo-7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c
+GitHub Token Sample: ghp_1234567890abcdef1234567890abcdef1234
+Source Host: 198.51.100.77
+Authorization Header: Bearer Zx9K2mP7qR4tV8wX1yB5nC3jH6dF0sL2pQ9aW4eR8
+
+Action item: revoke sk-demo-7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c and notify ops-lead@example.net.

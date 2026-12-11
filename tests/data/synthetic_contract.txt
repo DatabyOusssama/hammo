@@ -1,0 +1,13 @@
+MASTER SERVICES CONTRACT (SYNTHETIC)
+
+Client Contact: oussama.hammougua@example.com
+Billing Fallback: billing@example.org
+Primary Phone: +33 6 12 34 56 78
+US Desk: (415) 555-0199
+Settlement IBAN: DE89 3704 0044 0532 0130 00
+Test Card: 4111-1111-1111-1111
+Portal: https://contracts.example.org/review?id=42
+Admin IP: 192.0.2.15
+Audit IPv6: 2001:db8::8a2e:370:7334
+
+Repeat contact notice: send signed PDF to oussama.hammougua@example.com.
